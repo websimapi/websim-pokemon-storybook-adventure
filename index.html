@@ -1,0 +1,33 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pokemon Storybook Adventure</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Login Section -->
+    <div id="loginSection" class="login-container">
+      <h2>Pokemon Storybook Login</h2>
+      <input type="text" id="usernameInput" placeholder="Enter your trainer name">
+      <input type="password" id="passwordInput" placeholder="Enter your trainer code">
+      <button id="loginBtn">Start Adventure</button>
+    </div>
+
+    <!-- Story Section (Hidden by default) -->
+    <div id="storySection" class="story-container" style="display: none;">
+      <h1>Pokemon Adventure Storybook</h1>
+      <div id="storyDisplay" class="story-display">
+        <!-- The image will be generated dynamically via JavaScript -->
+        <p id="storyText">Welcome to your Pokemon adventure!</p>
+      </div>
+      <div class="story-controls">
+        <button id="autoNarrateBtn">Auto Narrate Story</button>
+        <button id="nextPageBtn">Next Page</button>
+      </div>
+    </div>
+  </div>
+  <script src="story.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
